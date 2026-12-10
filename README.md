@@ -1,6 +1,6 @@
 # potok glasanje
 
-Tabla glasanja jedne grupe: Potok aplikacija koju donosi šablon **Glasanja** u meniju „Kreiraj podgrupu“. Napravljena je po šablonu [potok-vite](https://github.com/aberged/potok-vite/tree/align-alt-descriptions): Vite, TypeScript, Tailwind, daisyUI sa prefiksom `d-` i lit-html.
+Tabla glasanja jedne grupe: Potok aplikacija koju donosi šablon **Glasanja** u meniju „Kreiraj podgrupu“. Napravljena je po šablonu [potok-vite](https://github.com/aberged/potok-vite): Vite, TypeScript, Tailwind, daisyUI sa prefiksom `d-` i lit-html.
 
 Glasanja, glasovi i pravila su na serveru, u `PotokIde.Polls`. Isti model čitaju kartica u četu i kartica Glasanja na stranici grupe, a aplikacija je treći prikaz.
 
